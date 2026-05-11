@@ -1,0 +1,1636 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome icon cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css" />
+    <!-- main style  -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <title>E-commerce | Home</title>
+  </head>
+  <body>
+    <!-- header start -->
+    <header class="sticky-top">
+      <div class="d-flex align-items-center w-100 top-header">
+        <div
+          class="container d-flex align-items-center justify-content-between"
+        >
+          <div>
+            <p class="m-0 text-white">اهلاً بك في موقعنا</p>
+          </div>
+          <div class="social">
+            <ul class="m-0 d-flex align-items-center gap-3">
+              <li>
+                <a class="text-white" href="#">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+              </li>
+              <li>
+                <a class="text-white" href="#">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </li>
+              <li>
+                <a class="text-white" href="#">
+                  <i class="fa-brands fa-telegram"></i>
+                </a>
+              </li>
+              <li>
+                <a class="text-white" href="#">
+                  <i class="fa-brands fa-youtube"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+        <div class="container">
+          <!-- Logo / Brand -->
+          <a class="navbar-brand fw-bold" href="/">
+            <i class="fas fa-layer-group"></i>
+            موقعي |
+          </a>
+          <!-- زر القائمة في الشاشات الصغيرة -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#topNavbarContent"
+            aria-controls="topNavbarContent"
+            aria-expanded="false"
+            aria-label="تبديل القائمة"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- محتوى القائمة العلوية -->
+          <div class="collapse navbar-collapse" id="topNavbarContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-secondray"
+                  aria-current="page"
+                  href="#home"
+                >
+                  <i class="fas fa-home me-1"></i>الرئيسية
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#all-products">
+                  <i class="fas fa-info-circle me-1"></i>كل المنتجات
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">
+                  <i class="fas fa-cogs me-1"></i>الثاني
+                </a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <i class="fas fa-th-large me-1"></i>الأصناف
+                </a>
+                <ul
+                  class="dropdown-menu dropdown-menu-end"
+                  aria-labelledby="navbarDropdown"
+                >
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="fas fa-chart-line"></i>الأجهزة اللوحية
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="fas fa-users"></i>السماعات
+                    </a>
+                  </li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="fas fa-question-circle"></i>الأكسسوارات
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="fas fa-question-circle"></i>الشاشات
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="fas fa-question-circle"></i>الحواسيب
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">
+                  <i class="fas fa-envelope"></i> تواصل
+                </a>
+              </li>
+            </ul>
+            <!-- أزرار جانبية أو بحث (اختياري) -->
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="بحث..."
+                aria-label="بحث"
+              />
+              <button class="btn btn-outline-light" type="submit">
+                <i class="fas fa-search"></i>
+              </button>
+            </form>
+            <a href="#" class="btn btn-warning ms-2 btn-sm fw-semibold">
+              <i class="fas fa-user-plus"></i> تسجيل
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- header end -->
+    <!-- hero section start -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-gem" style="margin-left: 6px"></i> عرض الموسم · خصم
+            يصل إلى 40%
+          </div>
+          <h1>
+            اكتشف المستقبل<br />
+            مع <span class="hero-highlight">أحدث الأجهزة</span>
+          </h1>
+          <p class="hero-description">
+            تجربة تسوق فائقة السرعة، منتجات أصلية، ضمان شامل، وتوصيل مجاني
+            للطلبات فوق 299 ريال. ابدأ رحلتك التقنية الآن.
+          </p>
+          <div class="hero-buttons">
+            <a href="#all-products" class="btn-hero">
+              <i class="fas fa-shopping-cart"></i> تسوق الآن
+            </a>
+            <a href="#offers" class="btn-secondary">
+              <i class="fas fa-tags"></i> عروض اليوم
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <i class="fas fa-shipping-fast"></i>
+              <div class="stat-text">
+                <span>توصيل مجاني</span>
+                لجميع أنحاء البلاد
+              </div>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-shield-alt"></i>
+              <div class="stat-text">
+                <span>ضمان 3 سنوات</span>
+                على المنتجات الأصلية
+              </div>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-headset"></i>
+              <div class="stat-text">
+                <span>دعم 24/7</span>
+                فريق متخصص
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&auto=format"
+            alt="منتجات تقنية حديثة"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- hero section end -->
+    <!-- Category section start -->
+    <section class="Category py-5" id="Category">
+      <div class="container">
+        <div class="main-heading text-center py-5">
+          <h2 class="fs-1 fw-bold">التصنيفات</h2>
+        </div>
+        <div class="text-center row row-cols-2 row-cols-lg-5 g-3">
+          <!-- start -->
+          <div class="cat col">
+            <div
+              class="py-3 bg-info-subtle d-flex align-items-center justify-content-center border-top border-info border-5"
+            >
+              <img
+                class="img-fluid"
+                style="width: 148px; height: 148px"
+                src="images/category/mobile.webp"
+                alt=""
+              />
+            </div>
+            <div class="py-2 bg-dark-subtle">
+              <h4 class="fs-5 fw-semibold">الأجهزة اللوحية</h4>
+            </div>
+          </div>
+          <div class="cat col">
+            <div
+              class="py-3 bg-info-subtle d-flex align-items-center justify-content-center border-top border-info border-5"
+            >
+              <img
+                class="img-fluid"
+                style="width: 148px; height: 148px"
+                src="images/category/headphone.webp"
+                alt=""
+              />
+            </div>
+            <div class="bg-dark-subtle py-2">
+              <h4 class="fs-5 fw-semibold">السماعات</h4>
+            </div>
+          </div>
+          <div class="cat col">
+            <div
+              class="py-3 bg-info-subtle d-flex align-items-center justify-content-center border-top border-info border-5"
+            >
+              <img
+                class="img-fluid"
+                style="width: 148px; height: 148px"
+                src="images/category/acc.webp"
+                alt=""
+              />
+            </div>
+            <div class="bg-dark-subtle py-2">
+              <h4 class="fs-5 fw-semibold">الأكسسوارات</h4>
+            </div>
+          </div>
+          <div class="cat col">
+            <div
+              class="py-3 bg-info-subtle d-flex align-items-center justify-content-center border-top border-info border-5"
+            >
+              <img
+                class="img-fluid"
+                style="width: 148px; height: 148px"
+                src="images/category/TV.webp"
+                alt=""
+              />
+            </div>
+            <div class="py-2 bg-dark-subtle">
+              <h4 class="fs-5 fw-semibold">الشاشات</h4>
+            </div>
+          </div>
+          <div class="cat col">
+            <div
+              class="py-3 bg-info-subtle d-flex align-items-center justify-content-center border-top border-info border-5"
+            >
+              <img
+                class="img-fluid"
+                style="width: 148px; height: 148px"
+                src="images/category/computer.webp"
+                alt=""
+              />
+            </div>
+            <div class="bg-dark-subtle py-2">
+              <h4 class="fs-5 fw-semibold">الحواسيب</h4>
+            </div>
+          </div>
+          <!-- end -->
+        </div>
+      </div>
+    </section>
+    <!-- Category section end -->
+    <!-- new products section start -->
+    <section class="py-5" id="new-products" style="background-color: #e5e5e5">
+      <div class="container">
+        <div class="main-heading text-center py-5">
+          <h2 class="fs-1 fw-bold">أحدث المنتجات</h2>
+        </div>
+        <div class="new-products row">
+          <!-- Slider main container -->
+          <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/laptop-2.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">Microsoft Surface Laptop</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    لابتوب مايكروسوفت سيرفس (Microsoft Surface Laptop) هو جهاز
+                    محمول راقٍ يجمع بين التصميم الأنيق وخفيف الوزن والأداء
+                    القوي، يتميز بشاشة PixelSense تعمل باللمس بدقة عالية، ولوحة
+                    مفاتيح مريحة، ويعمل بنظام Windows 11، مما يجعله مثالياً
+                    للمحترفين والطلاب والمهام اليومية.
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/8.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">سماعة WH-1000XM6</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    سوني سماعات راس لاسلكية WH-1000XM6 بخاصية الغاء الضوضاء،
+                    معالج اتش دي ان سي QN3، 12 ميكروفون، محسن ان سي تكيفي
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/laptop-3.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">Microsoft Surface Laptop</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    لابتوب مايكروسوفت سيرفس (Microsoft Surface Laptop) هو جهاز
+                    محمول راقٍ يجمع بين التصميم الأنيق وخفيف الوزن والأداء
+                    القوي، يتميز بشاشة PixelSense تعمل باللمس بدقة عالية، ولوحة
+                    مفاتيح مريحة، ويعمل بنظام Windows 11، مما يجعله مثالياً
+                    للمحترفين والطلاب والمهام اليومية.
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/6.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">سماعة WH-G900N</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    سوني سماعة راس للالعاب H9 من انزون، سماعة بلوتوث لاسلكية
+                    بخاصية الغاء الضوضاء مع ميكروفون، صوت مكاني 360 درجة
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/2.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">iPhone 13 Pro Max</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    يعتبر آيفون 13 برو ماكس (iPhone 13 Pro Max) هاتفاً رائداً
+                    يجمع بين الأداء القوي والتصميم الأنيق، يتميز بشاشة 6.7 بوصة
+                    ProMotion بسلاسة 120Hz، ومعالج A15 Bionic السريع
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/3.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">iPhone 14 Pro Max</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    يفون 14 برو ماكس هو هاتف رائد بشاشة 6.7 بوصة Super Retina
+                    XDR مزودة بـ Dynamic Island وميزة Always-On. يتميز بكاميرا
+                    خلفية أساسية بدقة 48 ميجابكسل، معالج A16 Bionic القوي،
+                    وتصميم من الفولاذ المقاوم للصدأ ومقاوم للماء
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/7.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">iPhone 13</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    آيفون 13 هو هاتف ذكي رائد من أبل (2021) يتميز بشاشة OLED
+                    مقاس 6.1 بوصة، ومعالج A15 Bionic السريع، ونظام كاميرا مزدوجة
+                    (12+12 ميجابكسل) بترتيب قطري لتصوير احترافي. يأتي بتصميم .
+                    زجاجي متين، مقاومة للماء والغبار
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/4.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">سامسونغ s23</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    هاتف رائد مدمج وقوي، يتميز بشاشة 6.1 بوصة Dynamic AMOLED 2X
+                    بسرعة 120 هرتز، ومعالج Snapdragon 8 Gen 2 السريع، وكاميرا
+                    خلفية ثلاثية بدقة 50 ميجابكسل توفر صوراً عالية الجودة، مع
+                    بطارية 3900 مللي أمبير وشحن سريع 25 واط، كل ذلك في تصميم
+                    متين ومقاوم للماء
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                    <i class="fa-regular fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+              <div
+                class="swiper-slide product bg-white rounded-3 overflow-hidden shadow-lg"
+              >
+                <div class="quick-icon d-flex flex-column gap-3 p-2">
+                  <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-solid fa-code-compare"></i>
+                  </a>
+                </div>
+                <div class="produtc-img bg-info-subtle">
+                  <img
+                    class="img-fluid border-bottom border-primary-subtle"
+                    src="images/new-products/laptop-1.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="product-info p-3">
+                  <h4 class="mb-2 fw-bold fs-5">Lenovo ThinkBook 14</h4>
+                  <p
+                    class="product-description text-dark-emphasis lh-base fw-medium"
+                  >
+                    هو لابتوب أعمال أنيق مقاس 14 بوصة، يتميز بتصميم متين من
+                    الألومنيوم، وأداء مستقر بمعالجات Intel Core (حتى الجيل الـ
+                    13 أو Ultra). يركز على الإنتاجية، الخصوصية (بصمة الإصبع/IR)،
+                    ويأتي بشاشات IPS FHD، مما يجعله خياراً ممتازاً للموظفين
+                    والتنقل اليومي.
+                  </p>
+                  <div class="stars d-flex gap-2 mb-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <i class="fa-solid fa-star text-warning"></i>
+                  </div>
+                  <div
+                    class="price d-flex align-items-center justify-content-between"
+                  >
+                    <p class="text-danger text-decoration-line-through fs-5">
+                      250$
+                    </p>
+                    <p class="text-success fw-bold fs-5">200$</p>
+                  </div>
+                  <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+                </div>
+              </div>
+            </div>
+            <!-- If we need pagination -->
+            <!-- <div class="swiper-pagination"></div> -->
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <!-- If we need scrollbar -->
+            <!-- <div class="swiper-scrollbar"></div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- new products section end -->
+    <!-- All products section start -->
+    <section class="py-5" id="all-products">
+      <div class="container">
+        <div class="main-heading text-center py-5">
+          <h2 class="fs-1 fw-bold">كافة المنتجات</h2>
+        </div>
+        <div
+          class="filter-button-group mb-5 d-flex align-items-center flex-wrap gap-2"
+        >
+          <button type="button" data-filter="*" class="btn btn-primary active">
+            كل المنتجات
+          </button>
+          <button type="button" data-filter=".phone" class="btn btn-primary">
+            الموبايلات
+          </button>
+          <button
+            type="button"
+            data-filter=".headphone"
+            class="btn btn-primary"
+          >
+            السماعات
+          </button>
+          <button type="button" data-filter=".laptop" class="btn btn-primary">
+            لابتوبات
+          </button>
+        </div>
+        <div class="all-products row row-cols-2 row-cols-lg-4 g-3">
+          <!-- start products -->
+          <div class="laptop">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/laptop-2.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">Microsoft Surface Laptop</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  لابتوب مايكروسوفت سيرفس (Microsoft Surface Laptop) هو جهاز
+                  محمول راقٍ يجمع بين التصميم الأنيق وخفيف الوزن والأداء القوي،
+                  يتميز بشاشة PixelSense تعمل باللمس بدقة عالية، ولوحة مفاتيح
+                  مريحة، ويعمل بنظام Windows 11، مما يجعله مثالياً للمحترفين
+                  والطلاب والمهام اليومية.
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="headphone">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/8.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">سماعة WH-1000XM6</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  سوني سماعات راس لاسلكية WH-1000XM6 بخاصية الغاء الضوضاء، معالج
+                  اتش دي ان سي QN3، 12 ميكروفون، محسن ان سي تكيفي
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="laptop">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/laptop-3.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">Microsoft Surface Laptop</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  لابتوب مايكروسوفت سيرفس (Microsoft Surface Laptop) هو جهاز
+                  محمول راقٍ يجمع بين التصميم الأنيق وخفيف الوزن والأداء القوي،
+                  يتميز بشاشة PixelSense تعمل باللمس بدقة عالية، ولوحة مفاتيح
+                  مريحة، ويعمل بنظام Windows 11، مما يجعله مثالياً للمحترفين
+                  والطلاب والمهام اليومية.
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="headphone">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/6.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">سماعة WH-G900N</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  سوني سماعة راس للالعاب H9 من انزون، سماعة بلوتوث لاسلكية
+                  بخاصية الغاء الضوضاء مع ميكروفون، صوت مكاني 360 درجة
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="phone">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/2.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">iPhone 13 Pro Max</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  يعتبر آيفون 13 برو ماكس (iPhone 13 Pro Max) هاتفاً رائداً يجمع
+                  بين الأداء القوي والتصميم الأنيق، يتميز بشاشة 6.7 بوصة
+                  ProMotion بسلاسة 120Hz، ومعالج A15 Bionic السريع
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="phone">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/7.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">iPhone 13</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  آيفون 13 هو هاتف ذكي رائد من أبل (2021) يتميز بشاشة OLED مقاس
+                  6.1 بوصة، ومعالج A15 Bionic السريع، ونظام كاميرا مزدوجة (12+12
+                  ميجابكسل) بترتيب قطري لتصوير احترافي. يأتي بتصميم . زجاجي
+                  متين، مقاومة للماء والغبار
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="phone">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/4.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">سامسونغ s23</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  هاتف رائد مدمج وقوي، يتميز بشاشة 6.1 بوصة Dynamic AMOLED 2X
+                  بسرعة 120 هرتز، ومعالج Snapdragon 8 Gen 2 السريع، وكاميرا
+                  خلفية ثلاثية بدقة 50 ميجابكسل توفر صوراً عالية الجودة، مع
+                  بطارية 3900 مللي أمبير وشحن سريع 25 واط، كل ذلك في تصميم متين
+                  ومقاوم للماء
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+          <div class="laptop">
+            <div
+              class="col product bg-white rounded-3 overflow-hidden shadow-lg"
+            >
+              <div class="quick-icon d-flex flex-column gap-3 p-2">
+                <a href="#">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+                <a href="#">
+                  <i class="fa-solid fa-code-compare"></i>
+                </a>
+              </div>
+              <div class="produtc-img bg-info-subtle">
+                <img
+                  class="img-fluid border-bottom border-primary-subtle"
+                  src="images/new-products/laptop-1.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="product-info p-3">
+                <h4 class="mb-2 fw-bold fs-5">Lenovo ThinkBook 14</h4>
+                <p
+                  class="product-description text-dark-emphasis lh-base fw-medium"
+                >
+                  هو لابتوب أعمال أنيق مقاس 14 بوصة، يتميز بتصميم متين من
+                  الألومنيوم، وأداء مستقر بمعالجات Intel Core (حتى الجيل الـ 13
+                  أو Ultra). يركز على الإنتاجية، الخصوصية (بصمة الإصبع/IR)،
+                  ويأتي بشاشات IPS FHD، مما يجعله خياراً ممتازاً للموظفين
+                  والتنقل اليومي.
+                </p>
+                <div class="stars d-flex gap-2 mb-2">
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <i class="fa-regular fa-star text-warning"></i>
+                </div>
+                <div
+                  class="price d-flex align-items-center justify-content-between"
+                >
+                  <p class="text-danger text-decoration-line-through fs-5">
+                    250$
+                  </p>
+                  <p class="text-success fw-bold fs-5">200$</p>
+                </div>
+                <a href="#" class="btn btn-primary w-100">إضافة إلى السلة</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- </div> -->
+      </div>
+    </section>
+    <!-- All products section end -->
+    <!-- ads section start -->
+    <section class="ads py-5">
+      <div class="container">
+        <div class="row g-3">
+          <div class="ad col-12 col-md-4 rounded-4">
+            <div class="image rounded-4 overflow-hidden w-100 h-100">
+              <div class="overlay"></div>
+              <img class="img-fluid" src="images/ads/ads-1.webp" alt="" />
+              <div class="ad-info">
+                <h4 class="d-flex justify-content-center">
+                  أحدث الأجهزة اللوحية
+                </h4>
+                <button class="btn btn-danger">تسوق الآن</button>
+              </div>
+            </div>
+          </div>
+          <div class="ad col-12 col-md-4 rounded-4">
+            <div class="image rounded-4 overflow-hidden">
+              <div class="overlay"></div>
+              <img class="img-fluid" src="images/ads/ads-2.webp" alt="" />
+              <div class="ad-info">
+                <h4 class="d-flex justify-content-center">
+                  أحدث الساعات العالمية
+                </h4>
+                <button class="btn btn-danger">تسوق الآن</button>
+              </div>
+            </div>
+          </div>
+          <div class="ad col-12 col-md-4 rounded-4">
+            <div class="image rounded-4 overflow-hidden">
+              <div class="overlay"></div>
+              <img
+                class="img-fluid bg-dark-subtle"
+                src="images/ads/ads-3.webp"
+                alt=""
+              />
+              <div class="ad-info">
+                <h4 class="d-flex justify-content-center">
+                  أحدث الحواسيب المحمولة
+                </h4>
+                <button class="btn btn-danger">تسوق الآن</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ads section end -->
+    <!-- sale today section start -->
+    <section class="sale-today py-5" id="offers">
+      <div class="container">
+        <div class="row g-4">
+          <!-- col one -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <h5 class="offer-heading mb-4 fw-bold">تخفضيات اليوم</h5>
+            <div class="offers d-flex flex-column gap-3">
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-1.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    سماعات أذن رياضية من Bose - سماعات أذن لاسلكية - بلوتوث داخل
+                    الأذن...
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$1,500</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-2.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">هاتف ذكي مسبق الدفع من بتقنية 4G LTE</p>
+                  <span class="text-primary fw-bold fs-5">$1,500</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-3.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    تلفزيون ذكي بتقنية LED بدقة 4K UHD مزود بتقنية Chromecast
+                    المدمجة
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$30</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-4.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    تلفزيون ذكي بتقنية LED بدقة 4K UHD مزود بتقنية Chromecast
+                    المدمجة
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$300</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- col two -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <h5 class="offer-heading mb-4 fw-bold">الأكثر مبيعاً</h5>
+            <div class="offers d-flex flex-column gap-3">
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-5.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    سماعات أذن رياضية من Bose - سماعات أذن لاسلكية - بلوتوث داخل
+                    الأذن...
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$1,500</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-6.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">هاتف ذكي مسبق الدفع من بتقنية 4G LTE</p>
+                  <span class="text-primary fw-bold fs-5">$1,500</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-7.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    تلفزيون ذكي بتقنية LED بدقة 4K UHD مزود بتقنية Chromecast
+                    المدمجة
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$30</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-8.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    تلفزيون ذكي بتقنية LED بدقة 4K UHD مزود بتقنية Chromecast
+                    المدمجة
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$300</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- col three -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <h5 class="offer-heading mb-4 fw-bold">الأعلى تقيماً</h5>
+            <div class="offers d-flex flex-column gap-3">
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-9.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    سماعات أذن رياضية من Bose - سماعات أذن لاسلكية - بلوتوث داخل
+                    الأذن...
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$1,500</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-10.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">هاتف ذكي مسبق الدفع من بتقنية 4G LTE</p>
+                  <span class="text-primary fw-bold fs-5">$1,500</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-11.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    تلفزيون ذكي بتقنية LED بدقة 4K UHD مزود بتقنية Chromecast
+                    المدمجة
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$30</span>
+                </div>
+              </div>
+              <div
+                class="offer d-flex align-items-center gap-2 border p-2 rounded"
+              >
+                <div class="offer-image">
+                  <img src="images/offers/offer-12.webp" alt="" />
+                </div>
+                <div class="offer-info">
+                  <p class="mb-1">
+                    تلفزيون ذكي بتقنية LED بدقة 4K UHD مزود بتقنية Chromecast
+                    المدمجة
+                  </p>
+                  <span class="text-primary fw-bold fs-5">$300</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- sale today section end -->
+
+    <!-- Offcanvas start -->
+    <!-- offcanvas Login start -->
+    <div
+      class="offcanvas offcanvas-start"
+      tabindex="-1"
+      id="offcanvasLogin"
+      aria-labelledby="offcanvasExampleLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasExampleLabel">تسجيل الدخول</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div>
+          Some text as placeholder. In real life you can have the elements you
+          have chosen. Like, text, images, lists, etc.
+        </div>
+        <div class="dropdown mt-3">
+          <button
+            class="btn btn-secondary dropdown-toggle"
+            type="button"
+            data-bs-toggle="dropdown"
+          >
+            Dropdown button
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- offcanvas Login -->
+    <!-- offcanvas Cart start -->
+    <div
+      class="offcanvas offcanvas-end"
+      tabindex="-1"
+      id="offcanvasRight"
+      aria-labelledby="offcanvasRightLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasRightLabel">
+          Offcanvas right
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">uhasuhasu</div>
+    </div>
+    <!-- offcanvas Cart end -->
+    <!-- Offcanvas end -->
+
+    <!-- footer start -->
+    <footer class="py-5 mt-5 border-top border-primary border-5">
+      <div class="container">
+        <div class="row text-start">
+          <div class="col-12 col-md-6 col-lg-3 text-white">
+            <a class="logo navbar-brand fw-bold mb-4 d-block" href="/">
+              <h3>
+                <i class="fas fa-layer-group"></i>
+                موقعي |
+              </h3>
+            </a>
+            <p>
+              تجربة تسوق فائقة السرعة، منتجات أصلية، ضمان شامل، وتوصيل مجاني
+              للطلبات فوق 299 ريال. ابدأ رحلتك التقنية الآن.
+            </p>
+            <p><i class="fa-solid fa-location-dot me-2"></i>سوريا - حمص</p>
+            <p><i class="fa-solid fa-phone me-2"></i>9631245457</p>
+            <p><i class="fa-solid fa-envelope me-2"></i>mouhammad@gmail.com</p>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <h3 class="text-white mb-4">أهم الروابط</h3>
+            <ul class="p-0">
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#home">الرئيسية</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#Category">الأصناف</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#new-products">أحدث المنتجات</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#all-products">كل المنتجات</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#offers">العروض اليومية</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">الجوالات</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">الجوالات</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <h3 class="text-white mb-4">التصنيفات</h3>
+            <ul class="p-0">
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">الأجهزة اللوحية</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">السماعات</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">الأكسسوارات</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">الشاشات</a>
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-angles-left text-white m-1"></i>
+                <a class="text-white" href="#">الحواسيب</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <h3 class="text-white mb-4">النشرة البريدية</h3>
+            <p class="text-white">
+              تجربة تسوق فائقة السرعة، منتجات أصلية، ضمان شامل، وتوصيل مجاني
+            </p>
+            <form action="">
+              <input
+                class="form-control mb-2"
+                type="email"
+                placeholder="الرجاء إدخال البريد"
+              />
+              <input
+                class="btn btn-danger w-100"
+                type="submit"
+                value="اشتراك"
+              />
+            </form>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- swiper js cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- jquery cdn -->
+    <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- isotope filter cdn -->
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <!-- bootstrap js cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
